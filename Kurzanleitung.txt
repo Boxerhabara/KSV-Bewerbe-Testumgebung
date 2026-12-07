@@ -1,13 +1,14 @@
-﻿KSV Siemens Bewerbe – Offline-Testkopie
-Stand team-v90 aus dem aktuellen Online-Arbeitsprojekt
+KSV Siemens Bewerbe – Offline-Testkopie
+Stand team-v115 aus dem Online-Arbeitsprojekt
 
 Öffne index.html per Doppelklick in einem aktuellen Browser auf dem PC.
-Die Datei enthält die App und ihre Bibliotheken. Für den Start reicht diese Datei.
+Die Datei enthält die App und ihre Bibliotheken.
 
-Testdaten liegen im Browser in einem separaten Speicher. Öffne die Datei erneut
-mit demselben Browserprofil, wenn du deine Testdaten weiterverwenden möchtest.
-Beim ersten Start ist die Kopie leer. Unter Daten Import/Export kannst du über
-Backup einspielen eine vorhandene Sicherung für deine Tests übernehmen.
+Die Offline-App speichert in einem eigenen Browserspeicher. Öffne sie
+mit demselben Browserprofil, um vorhandene Testdaten weiterzuverwenden.
+Über Daten Import/Export → Backup einspielen kannst du bei Bedarf einen
+Datenstand für den Test übernehmen. Das Einspielen ersetzt die lokalen
+Testdaten nach einer Bestätigung. Der Vorgang lässt sich rückgängig machen.
 
-Unter Daten Import/Export lassen sich bei Bedarf auch Unterschriften lokal laden.
-Für reguläre Arbeit öffne wie gewohnt dein Online-Arbeitsprojekt.
+Unterschriften lassen sich bei Bedarf unter Daten Import/Export lokal laden.
+Für die reguläre Arbeit verwende wieder die Online-App.
