@@ -1,13 +1,13 @@
 KSV Siemens Bewerbe – Offline-Testkopie
-Stand team-v158 aus dem Online-Arbeitsprojekt
+Stand v169 aus dem Online-Arbeitsprojekt
 
 Öffne index.html per Doppelklick in Edge, Chrome oder einem anderen aktuellen Browser.
 Die beiden Regelwerke und die für Suche und Exporte nötigen Bibliotheken sind eingebettet.
 
-Die Testkopie nutzt einen eigenen Browserspeicher. Öffne sie am selben Ort und
-im selben Browserprofil, um vorhandene Offline-Testdaten weiterzuverwenden.
-Über „Daten Import/Export → Backup einspielen“ kannst du bei Bedarf einen
-Datenstand für den Test übernehmen. Die App fragt vor dem Ersetzen nach.
-Bei Bedarf kannst du Unterschriften in diesem Bereich lokal hinzufügen.
+Die Testkopie speichert im Browser und hat keine Verbindung zu Supabase.
+Öffne sie am selben Ort und im selben Browserprofil, um vorhandene Offline-Testdaten weiterzuverwenden.
+Über „Daten Import/Export → Backup einspielen“ kannst du bei Bedarf einen Datenstand
+für den Test übernehmen. Die App fragt vor dem Ersetzen nach.
+Für PDF- und Excel-Exporte kannst du Unterschriften in diesem Bereich lokal hinzufügen.
 
 Für die reguläre Vereinsarbeit verwende deine Online-App.
