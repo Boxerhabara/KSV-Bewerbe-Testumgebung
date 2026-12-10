@@ -1,5 +1,5 @@
 KSV Siemens Bewerbe – Offline-Testkopie
-Stand v173 aus dem Online-Arbeitsprojekt
+Stand v174 aus dem Online-Arbeitsprojekt
 
 Öffne index.html per Doppelklick in Edge, Chrome oder einem anderen aktuellen Browser.
 Die beiden Regelwerke und die für Suche und Exporte nötigen Bibliotheken sind eingebettet.
