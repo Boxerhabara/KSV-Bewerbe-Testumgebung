@@ -1,13 +1,10 @@
 KSV Siemens Bewerbe – Offline-Testkopie
-Stand v196 aus dem Online-Arbeitsprojekt
+Stand offline-v219
 
-Öffne index.html per Doppelklick in Edge, Chrome oder einem anderen aktuellen Browser.
-Die beiden Regelwerke und die für Suche und Exporte nötigen Bibliotheken sind eingebettet.
-
-Die Testkopie speichert im Browser und hat keine Verbindung zu Supabase.
-Öffne sie am selben Ort und im selben Browserprofil, um vorhandene Offline-Testdaten weiterzuverwenden.
-Über „Daten Import/Export → Backup einspielen“ kannst du bei Bedarf einen Datenstand
-für den Test übernehmen. Die App fragt vor dem Ersetzen nach.
-Für PDF- und Excel-Exporte kannst du Unterschriften in diesem Bereich lokal hinzufügen.
-
-Für die reguläre Vereinsarbeit verwende deine Online-App.
+Öffne index.html per Doppelklick in Chrome, Edge oder einem anderen aktuellen Browser.
+Die Regelwerke und Bibliotheken für Suche und Exporte sind in der Datei eingebettet.
+Bewerbe, Schützen, Ergebnisse und Mitgliedsstatus werden nur im lokalen Offline-Testdatenspeicher gespeichert.
+Für PDF- und Excel-Exporte kannst du unter Daten Import/Export lokale Unterschriften hinterlegen.
+Um bisherige Offline-Testdaten weiterzuverwenden, öffne index.html am bisherigen Speicherort
+C:\Users\boxer\Documents\Chatgtp\OFFLINE im selben Browserprofil.
+Bei Bedarf kannst du über Daten Import/Export ein Backup als Kopie für den Test übernehmen.
